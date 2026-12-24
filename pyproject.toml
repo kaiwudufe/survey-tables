@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "survey-tables"
+version = "0.2.0"
+description = "Three-line Excel frequency and crosstab tables for survey data, with Jupyter notebook display."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "kaiwu" }]
+keywords = ["survey", "crosstab", "frequency", "excel", "three-line-table", "jupyter"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+notebook = ["ipython>=8"]
+
+[project.urls]
+Homepage = "https://pypi.org/project/survey-tables/"
+Repository = "https://github.com/kaiwudufe/survey-tables"
+Issues = "https://github.com/kaiwudufe/survey-tables/issues"
+PyPI = "https://pypi.org/project/survey-tables/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
